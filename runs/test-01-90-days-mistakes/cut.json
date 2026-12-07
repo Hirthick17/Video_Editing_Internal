@@ -1,0 +1,22 @@
+{
+ "projectId": "c0a829ec-72c5-4553-aff1-9fdecb0dd720",
+ "timelineId": "946a1a6c-dc60-4aab-83c9-9297739f71fd",
+ "canvas": [1080, 1920], "fps": 30, "punch": 1.12, "snap_s": 0.35,
+ "deletes": [],
+ "pieces": [
+  {"label": "HOOK channel start panni 90 days",  "assetId": "b8bb15e5", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_211728.wav", "in": 0.50, "out": 4.75},
+  {"label": "HOOK so naa panna thappa",          "assetId": "b8bb15e5", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_211728.wav", "in": 5.10, "out": 9.00},
+  {"label": "R1 first reason lack of consistency","assetId": "e40611a3", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212145.wav", "in": 0.40, "out": 2.75},
+  {"label": "R1 average 90 days la pathinganna", "assetId": "e40611a3", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212145.wav", "in": 7.40, "out": 14.60},
+  {"label": "R2 second problem script writing",  "assetId": "8fa46e4f", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212311.wav", "in": 17.00, "out": 20.50},
+  {"label": "R2 rant of 99 orey naal two weeks",  "assetId": "8fa46e4f", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212311.wav", "in": 21.90, "out": 34.20},
+  {"label": "R2 re-shooting laye waste-ah",      "assetId": "8fa46e4f", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212311.wav", "in": 36.50, "out": 39.60},
+  {"label": "R3 last mistake romba mokka",       "assetId": "f1c6c22c", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212749.wav", "in": 2.00, "out": 5.00},
+  {"label": "R3 that is",                        "assetId": "f1c6c22c", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212749.wav", "in": 7.95, "out": 9.00},
+  {"label": "R3 overhype in editing",            "assetId": "b310912d", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212634.wav", "in": 0.55, "out": 2.10},
+  {"label": "R3 top creators replicate sothapi", "assetId": "b310912d", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212634.wav", "in": 13.30, "out": 19.30},
+  {"label": "R3 pathinga oru level",             "assetId": "b310912d", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212634.wav", "in": 31.45, "out": 34.10},
+  {"label": "R3 better-ah kadaisila than",       "assetId": "b310912d", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212634.wav", "in": 43.70, "out": 47.65},
+  {"label": "CTA if you are a creator avoid it", "assetId": "937be89b", "wav": "D:/HirthicksVision/footage/test-01-analysis/audio/video_20250825_212950.wav", "in": 0.20, "out": 9.25}
+ ]
+}

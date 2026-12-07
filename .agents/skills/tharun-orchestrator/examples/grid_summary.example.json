@@ -1,0 +1,39 @@
+{
+  "duration_s": 35,
+  "fps": 30,
+  "seed": 7,
+  "beat_map_s": {
+    "hook": [
+      0.0,
+      5.95
+    ],
+    "friction": [
+      5.95,
+      14.0
+    ],
+    "pivot": [
+      14.0,
+      21.0
+    ],
+    "proof": [
+      21.0,
+      28.0
+    ],
+    "cta": [
+      28.0,
+      35.0
+    ]
+  },
+  "v1_cuts": 21,
+  "clip_len_s": {
+    "min": 0.6,
+    "median": 1.6,
+    "mean": 1.67,
+    "max": 2.5
+  },
+  "sfx_kept": 8,
+  "sfx_dropped": [
+    "screenshot_flash@9.0s"
+  ],
+  "interrupt_punch_ins_added": 0
+}

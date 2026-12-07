@@ -1,5 +1,9 @@
 # Hirthick’s Vision Studio | Video Editing Automation Backend
 
+> **Current pipelines (Dec 2026):** start with [`AGENTS.md`](AGENTS.md) and the setup guide
+> [`docs/PIPELINE_REUSE.md`](docs/PIPELINE_REUSE.md) (Shorts and SaaS-demo pipelines in ChatCut Desktop).
+> The rest of this README describes the legacy LangGraph backend in `app/`.
+
 > **An enterprise-grade, resumable, graph-orchestrated backend for AI-assisted YouTube Shorts production using LangGraph, Pydantic, ChatCut Desktop MCP, SQLite, and an Inter-font kinetic typography animation engine.**
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)

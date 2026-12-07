@@ -1135,19 +1135,15 @@ def api_get_channel_monitor():
         "channel_name": "Hirthick's Vision",
         "access_mode": "READ_ONLY",
         "hard_prohibition": "Auto-publishing, uploading, or scheduling to YouTube is strictly forbidden in code.",
+        # No analytics source is connected yet. Never show placeholder numbers as real data:
+        # these stay null until real YouTube/Instagram analytics are imported.
+        "data_source": None,
         "kpis": {
-            "average_views_per_short": 42500,
-            "average_retention_pct": 74.8,
-            "average_polish_time_minutes": 24.5,
-            "time_saved_hours_this_month": 48.7,
-            "shorts_produced_this_month": 8,
-            "pattern_a_compliance": "100%",
+            "average_views_per_short": None,
+            "average_retention_pct": None,
+            "shorts_published": 0,
         },
-        "recent_shorts": [
-            {"id": "SH-13", "title": "Stop Building Alone", "views": 58200, "retention": "78.2%", "polish_time": "24.5 min"},
-            {"id": "SH-12", "title": "Why Python 3.13 Changes Everything", "views": 41200, "retention": "73.1%", "polish_time": "26.0 min"},
-            {"id": "SH-11", "title": "5 Git Mistakes Every Senior Makes", "views": 39800, "retention": "71.5%", "polish_time": "28.5 min"},
-        ],
+        "recent_shorts": [],
     }
 
 

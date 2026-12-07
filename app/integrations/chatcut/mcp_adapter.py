@@ -55,6 +55,8 @@ ALLOWED_CHATCUT_TOOLS = {
     # Asset management
     "push_asset",
     "browse_assets",
+    "browse_library",
+    "manage_template",
     "get_asset",
     # Markers
     "add_marker",

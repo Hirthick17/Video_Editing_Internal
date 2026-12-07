@@ -1,0 +1,135 @@
+Timeline "Timeline" 946a1a6c-dc60-4aab-83c9-9297739f71fd | 1080x1920 30fps | 1980f (66s) | range [0,1980)
+Editor at turn start: playhead n/a | selected none | tracks 25710d3f79,9e557456f0,5f996069f2,d54ebef95b,16c718b83b,b111817c24,a4a84acb3b,5be018795e,a4548b0970
+Views: timeline
+Timeline frames [from,to); src seconds; IDs: safe 10-char/full.
+Tracks 9 | showing 100 of 105 entries; timeline length 66 s | more: offset=100 timelineId=946a1a6c-dc60-4aab-83c9-9297739f71fd
+Query: offset=0 limit=100
+V1 25710d3f79 video order=0
+  [0,146) video 640999d3b9 placed "video_20250825_211728" asset b8bb15e58c src [0.14,5.006667)
+  [146,268) video 0fae12e0a9 placed "video_20250825_211728" asset b8bb15e58c src [5.1,9.166666)
+  [268,353) video 28f333b110 placed "video_20250825_212145" asset e40611a356 src [0.04,2.873334)
+  [353,558) video a3edf39f39 placed "video_20250825_212145" asset e40611a356 src [7.5,14.333333)
+  [558,680) video 54c69c478c placed "video_20250825_212311" asset 8fa46e4f79 src [16.7,20.766667)
+  [680,1028) video 97a80a0303 placed "video_20250825_212311" asset 8fa46e4f79 src [22.24,33.84)
+  [1028,1137) video 0e88fbda7c placed "video_20250825_212311" asset 8fa46e4f79 src [36.3,39.933333)
+  [1137,1231) video 518c969e06 placed "video_20250825_212749" asset f1c6c22c68 src [1.7,4.833333)
+  [1231,1255) video ba83bf4089 placed "video_20250825_212749" asset f1c6c22c68 src [8.3,9.1)
+  [1255,1258) gap
+  [1258,1319) video 3c67f7103f placed "video_20250825_212634" asset b310912d43 src [0.2,2.233334)
+  [1319,1494) video fa553361d5 placed "video_20250825_212634" asset b310912d43 src [13.36,19.193333)
+  [1494,1562) video 1730eeee03 placed "video_20250825_212634" asset b310912d43 src [31.48,33.746667)
+  [1562,1677) video d651d8672b placed "video_20250825_212634" asset b310912d43 src [43.94,47.773333)
+  [1677,1980) video 390bfad73c placed "video_20250825_212950" asset 937be89bac src [0,10.1)
+V2 9e557456f0 video order=1
+  [0,140) gap
+  [140,175) video 6b848777d4 placed "Screenrecording_20250829_055631" asset aa678a3e3a src [16,17.166666)
+  [175,230) video d540c17d22 placed "WhatsApp Video 2025-08-28 at 12.57.29_a94fc06a" asset 86256dd945 src [0.5,2.333334)
+  [230,410) gap
+  [410,465) video 63485ffcad placed "Screenrecording_20250829_055631" asset aa678a3e3a src [8,9.833333)
+  [465,500) gap
+  [500,550) video ccb18b8fc9 placed "WhatsApp Video 2025-08-28 at 12.57.30_aa4b8933" asset 4ebef3b136 src [1,2.666666)
+  [550,730) gap
+  [730,790) video d8e7edf164 placed "Screenrecording_20250829_055631" asset aa678a3e3a src [18,20)
+  [790,850) gap
+  [850,905) video 0f3156cf28 placed "pen-diary" asset 700457557f src [3,4.833334)
+  [905,950) gap
+  [950,1005) video 26243194d6 placed "late-night-study" asset 9b15c72a66 src [1,2.833333)
+  [1005,1070) gap
+  [1070,1125) video 61eff2498d placed "camera-recording" asset dadb9eec69 src [4,5.833333)
+  [1125,1373) gap
+  [1373,1423) video ceec175493 placed "WhatsApp Video 2025-08-28 at 12.57.55_fdbd1c91" asset 31d38e48ba src [0.5,2.166666)
+  [1423,1443) gap
+  [1443,1491) video 4b6fa719fd placed "exhausted-employee" asset fafa3f767c src [2,3.6)
+  [1491,1733) gap
+  [1733,1793) video 703d0d6939 placed "camera-recording" asset dadb9eec69 src [10,12)
+  … 3 more entries on this track, up to frame 1980 (66 s) (not shown on this page)
+V3 5f996069f2 video order=2
+  [0,40) video 17c149d714 placed "calendar-flip" asset d08c707d9c src [0.5,1.833333)
+  [40,1980) gap
+V4 d54ebef95b video order=3
+  [0,40) gap
+  [40,92) motion-graphic 2a71f896c7 placed "Electric Impact · Impact Word" asset cd287db607
+  [92,140) motion-graphic 132a17d18d placed "Electric Impact · Impact Word" asset cd287db607
+  [140,300) gap
+  [300,353) motion-graphic 8b18cad921 placed "Electric Impact · Impact Word" asset cd287db607
+  [353,600) gap
+  [600,680) motion-graphic 4a7cb2edb1 placed "Electric Impact · Impact Word" asset cd287db607
+  [680,1255) gap
+  [1255,1319) motion-graphic 20ab844979 placed "Electric Impact · Impact Word" asset cd287db607
+  [1319,1980) gap
+A1 16c718b83b audio order=4
+  [0,146) audio c2dd938424 placed "video_20250825_211728" asset b8bb15e58c:video src [0.14,5.006667) audio=embedded
+  [146,268) audio 33f0d9e707 placed "video_20250825_211728" asset b8bb15e58c:video src [5.1,9.166666) audio=embedded
+  [268,353) audio 3cdbb4d639 placed "video_20250825_212145" asset e40611a356:video src [0.04,2.873334) audio=embedded
+  [353,558) audio d79f60fbb4 placed "video_20250825_212145" asset e40611a356:video src [7.5,14.333333) audio=embedded
+  [558,680) audio 3f08a96ef8 placed "video_20250825_212311" asset 8fa46e4f79:video src [16.7,20.766667) audio=embedded
+  [680,1028) audio bdfd5944f7 placed "video_20250825_212311" asset 8fa46e4f79:video src [22.24,33.84) audio=embedded
+  [1028,1137) audio fc941a9306 placed "video_20250825_212311" asset 8fa46e4f79:video src [36.3,39.933333) audio=embedded
+  [1137,1231) audio 95fa29e020 placed "video_20250825_212749" asset f1c6c22c68:video src [1.7,4.833333) audio=embedded
+  [1231,1255) audio 9e64c1c185 placed "video_20250825_212749" asset f1c6c22c68:video src [8.3,9.1) audio=embedded
+  [1255,1258) gap
+  [1258,1319) audio 9f34458ff1 placed "video_20250825_212634" asset b310912d43:video src [0.2,2.233334) audio=embedded
+  [1319,1494) audio e26ca3c0f2 placed "video_20250825_212634" asset b310912d43:video src [13.36,19.193333) audio=embedded
+  [1494,1562) audio 0e5feeba29 placed "video_20250825_212634" asset b310912d43:video src [31.48,33.746667) audio=embedded
+  [1562,1677) audio 0e9c21a55f placed "video_20250825_212634" asset b310912d43:video src [43.94,47.773333) audio=embedded
+  [1677,1980) audio 3c4c50c591 placed "video_20250825_212950" asset 937be89bac:video src [0,10.1) audio=embedded
+A2 b111817c24 audio order=5
+  [0,105) audio 2fd1c0f45d placed "Definitive Punch Impact" asset eb2caf598f src [0,3.5) gain=-16dB
+  [105,175) gap
+  [175,184) audio 7a80780a2c placed "Micro Whip Pan" asset 06b7882d23 src [0,0.3) gain=-12dB
+  [184,730) gap
+  [730,752) audio ab4f085f95 placed "Airy Short Whoosh" asset b933e90802 src [0,0.733334) gain=-12dB
+  [752,1258) gap
+  [1258,1388) audio 462a428029 placed "Explosive Flash Impact" asset a39a01911c src [0,4.333334) gain=-16dB
+  [1388,1943) gap
+  … 2 more entries on this track, up to frame 1980 (66 s) (not shown on this page)
+A3 a4a84acb3b audio order=6
+  [0,40) gap
+  [40,170) audio c375ecc22d placed "Explosive Flash Impact" asset a39a01911c src [0,4.333334) gain=-18dB
+  [170,300) gap
+  [300,426) audio 3a83ddb161 placed "Deep Arrival Boom" asset 21bf96615c src [0,4.2) gain=-16dB
+  [426,850) gap
+  [850,893) audio 1dc8041fa7 placed "Breezy Whip Whoosh" asset 8b7f186a35 src [0,1.433334) gain=-12dB
+  [893,1373) gap
+  [1373,1395) audio a47140507d placed "Airy Short Whoosh" asset b933e90802 src [0,0.733333) gain=-12dB
+  [1395,1980) gap
+A4 5be018795e audio order=7
+  [0,92) gap
+  [92,197) audio 08cd46e56d placed "Definitive Punch Impact" asset eb2caf598f src [0,3.5) gain=-18dB
+  [197,410) gap
+  [410,432) audio c6a2f2c8e6 placed "Airy Short Whoosh" asset b933e90802 src [0,0.733333) gain=-12dB
+  [432,1070) gap
+  [1070,1079) audio 8de221c595 placed "Micro Whip Pan" asset 06b7882d23 src [0,0.3) gain=-12dB
+  [1079,1443) gap
+  [1443,1452) audio faf414fbe1 placed "Micro Whip Pan" asset 06b7882d23 src [0,0.3) gain=-12dB
+  [1452,1980) gap
+A5 a4548b0970 audio order=8
+  [0,140) gap
+  [140,162) audio f9c6b58873 placed "Airy Short Whoosh" asset b933e90802 src [0,0.733333) gain=-12dB
+  [162,600) gap
+  [600,726) audio 5779e4878f placed "Deep Arrival Boom" asset 21bf96615c src [0,4.2) gain=-16dB
+  [726,1100) gap
+  [1100,1119) audio d60477ccb9 placed "Record Scratch Stop" asset acf5b641c8 src [0,0.633333) gain=-8dB
+  [1119,1677) gap
+  [1677,1729) audio 0540cb3468 placed "Bright Sparkle Whoosh" asset 7e4908dd4e src [0,1.733333) gain=-10dB
+  [1729,1980) gap
+Audio effects
+  audio-effect b640cef758 builtin:audio-effect-dialogue-level on=track:16c718b83b
+  audio-effect adbcb9f9fe builtin:audio-effect-limiter on=master
+Links 14
+  2088f70a96 640999d3b9,c2dd938424
+  217dfcf907 0fae12e0a9,33f0d9e707
+  4b4442c8d2 28f333b110,3cdbb4d639
+  6ea81915a4 a3edf39f39,d79f60fbb4
+  ce15a3f4c5 54c69c478c,3f08a96ef8
+  6d79e18173 97a80a0303,bdfd5944f7
+  4ba957ac28 0e88fbda7c,fc941a9306
+  1511c514c9 518c969e06,95fa29e020
+  0ae43ca3d7 ba83bf4089,9e64c1c185
+  58fa8265df 3c67f7103f,9f34458ff1
+  16aa712deb fa553361d5,e26ca3c0f2
+  af4f4a1d67 1730eeee03,0e5feeba29
+  714425ce5a d651d8672b,0e9c21a55f
+  29db3f2aa2 390bfad73c,3c4c50c591
+Groups 0/0
+Peers 0/0 (not on this page)

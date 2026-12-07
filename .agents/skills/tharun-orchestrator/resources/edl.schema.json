@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tharun Speaks EDL item",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "track", "kind", "start_f", "end_f", "created_by_rule", "locked"],
+    "properties": {
+      "id": {"type": "string", "description": "{TRACK}-{KIND}{NN}, e.g. V1-C07, OV-P02, A3-S05, TXT1-W014"},
+      "track": {"enum": ["V1", "OV-P", "OV-M", "TXT1", "TXT2", "TXT3", "A2", "A3", "MK"]},
+      "kind": {"enum": ["cut", "punch_in", "proof_overlay", "montage_still", "caption", "motion_graphic", "sfx", "marker"]},
+      "start_f": {"type": "integer", "minimum": 0},
+      "end_f": {"type": "integer", "minimum": 0},
+      "source": {"type": "string", "description": "file path, library template ID, or library sound ID"},
+      "source_type": {"enum": ["own_screenshot", "own_screen_recording", "own_chat_capture", "stock"]},
+      "beat": {"enum": ["hook", "friction", "pivot", "proof", "cta"]},
+      "intensity": {"type": "integer", "minimum": 1, "maximum": 5},
+      "event": {"type": "string", "description": "SFX only: the event that triggered it"},
+      "parent_id": {"type": "string", "description": "SFX only: ID of the item/marker it reacts to (Law 3)"},
+      "created_by_rule": {"type": "string", "description": "config key(s) that produced this item = the knob to turn if it is wrong"},
+      "locked": {"type": "boolean"}
+    }
+  }
+}

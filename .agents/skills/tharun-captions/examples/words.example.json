@@ -1,0 +1,562 @@
+[
+ {
+  "word": "Still",
+  "start_s": 0.071,
+  "end_s": 0.318
+ },
+ {
+  "word": "doing",
+  "start_s": 0.345,
+  "end_s": 0.6
+ },
+ {
+  "word": "this",
+  "start_s": 0.629,
+  "end_s": 0.877
+ },
+ {
+  "word": "manually?",
+  "start_s": 0.881,
+  "end_s": 1.2
+ },
+ {
+  "word": "Most",
+  "start_s": 1.418,
+  "end_s": 1.645
+ },
+ {
+  "word": "PG",
+  "start_s": 1.657,
+  "end_s": 1.883
+ },
+ {
+  "word": "owners",
+  "start_s": 1.907,
+  "end_s": 2.209
+ },
+ {
+  "word": "lose",
+  "start_s": 2.232,
+  "end_s": 2.481
+ },
+ {
+  "word": "hours",
+  "start_s": 2.489,
+  "end_s": 2.759
+ },
+ {
+  "word": "every",
+  "start_s": 2.802,
+  "end_s": 3.064
+ },
+ {
+  "word": "day",
+  "start_s": 3.101,
+  "end_s": 3.331
+ },
+ {
+  "word": "replying",
+  "start_s": 3.333,
+  "end_s": 3.674
+ },
+ {
+  "word": "on",
+  "start_s": 3.704,
+  "end_s": 3.891
+ },
+ {
+  "word": "WhatsApp.",
+  "start_s": 3.892,
+  "end_s": 4.26
+ },
+ {
+  "word": "Tenants",
+  "start_s": 4.46,
+  "end_s": 4.777
+ },
+ {
+  "word": "ask",
+  "start_s": 4.82,
+  "end_s": 5.052
+ },
+ {
+  "word": "the",
+  "start_s": 5.098,
+  "end_s": 5.311
+ },
+ {
+  "word": "same",
+  "start_s": 5.351,
+  "end_s": 5.589
+ },
+ {
+  "word": "questions",
+  "start_s": 5.635,
+  "end_s": 6.003
+ },
+ {
+  "word": "again",
+  "start_s": 6.008,
+  "end_s": 6.249
+ },
+ {
+  "word": "and",
+  "start_s": 6.26,
+  "end_s": 6.506
+ },
+ {
+  "word": "again.",
+  "start_s": 6.527,
+  "end_s": 6.818
+ },
+ {
+  "word": "Rent",
+  "start_s": 7.01,
+  "end_s": 7.251
+ },
+ {
+  "word": "dates,",
+  "start_s": 7.27,
+  "end_s": 7.545
+ },
+ {
+  "word": "food",
+  "start_s": 7.574,
+  "end_s": 7.82
+ },
+ {
+  "word": "timings,",
+  "start_s": 7.864,
+  "end_s": 8.2
+ },
+ {
+  "word": "wifi",
+  "start_s": 8.247,
+  "end_s": 8.507
+ },
+ {
+  "word": "password.",
+  "start_s": 8.557,
+  "end_s": 8.913
+ },
+ {
+  "word": "I",
+  "start_s": 9.098,
+  "end_s": 9.296
+ },
+ {
+  "word": "built",
+  "start_s": 9.343,
+  "end_s": 9.629
+ },
+ {
+  "word": "an",
+  "start_s": 9.656,
+  "end_s": 9.867
+ },
+ {
+  "word": "AI",
+  "start_s": 9.877,
+  "end_s": 10.095
+ },
+ {
+  "word": "agent",
+  "start_s": 10.123,
+  "end_s": 10.373
+ },
+ {
+  "word": "that",
+  "start_s": 10.376,
+  "end_s": 10.637
+ },
+ {
+  "word": "answers",
+  "start_s": 10.686,
+  "end_s": 10.967
+ },
+ {
+  "word": "all",
+  "start_s": 11.006,
+  "end_s": 11.221
+ },
+ {
+  "word": "of",
+  "start_s": 11.228,
+  "end_s": 11.415
+ },
+ {
+  "word": "it",
+  "start_s": 11.453,
+  "end_s": 11.673
+ },
+ {
+  "word": "instantly.",
+  "start_s": 11.675,
+  "end_s": 12.049
+ },
+ {
+  "word": "It",
+  "start_s": 12.229,
+  "end_s": 12.439
+ },
+ {
+  "word": "reads",
+  "start_s": 12.456,
+  "end_s": 12.739
+ },
+ {
+  "word": "the",
+  "start_s": 12.788,
+  "end_s": 13.007
+ },
+ {
+  "word": "message,",
+  "start_s": 13.057,
+  "end_s": 13.372
+ },
+ {
+  "word": "finds",
+  "start_s": 13.376,
+  "end_s": 13.643
+ },
+ {
+  "word": "the",
+  "start_s": 13.645,
+  "end_s": 13.847
+ },
+ {
+  "word": "answer,",
+  "start_s": 13.868,
+  "end_s": 14.178
+ },
+ {
+  "word": "and",
+  "start_s": 14.186,
+  "end_s": 14.38
+ },
+ {
+  "word": "replies",
+  "start_s": 14.423,
+  "end_s": 14.717
+ },
+ {
+  "word": "in",
+  "start_s": 14.764,
+  "end_s": 14.985
+ },
+ {
+  "word": "your",
+  "start_s": 15.003,
+  "end_s": 15.242
+ },
+ {
+  "word": "tone.",
+  "start_s": 15.267,
+  "end_s": 15.538
+ },
+ {
+  "word": "No",
+  "start_s": 15.744,
+  "end_s": 15.946
+ },
+ {
+  "word": "app",
+  "start_s": 15.977,
+  "end_s": 16.221
+ },
+ {
+  "word": "to",
+  "start_s": 16.246,
+  "end_s": 16.441
+ },
+ {
+  "word": "install,",
+  "start_s": 16.476,
+  "end_s": 16.787
+ },
+ {
+  "word": "no",
+  "start_s": 16.802,
+  "end_s": 17.028
+ },
+ {
+  "word": "training",
+  "start_s": 17.053,
+  "end_s": 17.382
+ },
+ {
+  "word": "needed.",
+  "start_s": 17.382,
+  "end_s": 17.682
+ },
+ {
+  "word": "Just",
+  "start_s": 17.888,
+  "end_s": 18.101
+ },
+ {
+  "word": "connect",
+  "start_s": 18.131,
+  "end_s": 18.444
+ },
+ {
+  "word": "your",
+  "start_s": 18.447,
+  "end_s": 18.694
+ },
+ {
+  "word": "WhatsApp",
+  "start_s": 18.718,
+  "end_s": 19.053
+ },
+ {
+  "word": "number.",
+  "start_s": 19.071,
+  "end_s": 19.387
+ },
+ {
+  "word": "Within",
+  "start_s": 19.601,
+  "end_s": 19.857
+ },
+ {
+  "word": "a",
+  "start_s": 19.86,
+  "end_s": 20.047
+ },
+ {
+  "word": "minute",
+  "start_s": 20.095,
+  "end_s": 20.364
+ },
+ {
+  "word": "it",
+  "start_s": 20.387,
+  "end_s": 20.59
+ },
+ {
+  "word": "handles",
+  "start_s": 20.605,
+  "end_s": 20.903
+ },
+ {
+  "word": "complaints,",
+  "start_s": 20.918,
+  "end_s": 21.3
+ },
+ {
+  "word": "reminders,",
+  "start_s": 21.33,
+  "end_s": 21.687
+ },
+ {
+  "word": "and",
+  "start_s": 21.705,
+  "end_s": 21.94
+ },
+ {
+  "word": "payments.",
+  "start_s": 21.941,
+  "end_s": 22.292
+ },
+ {
+  "word": "Last",
+  "start_s": 22.506,
+  "end_s": 22.736
+ },
+ {
+  "word": "month",
+  "start_s": 22.746,
+  "end_s": 23.025
+ },
+ {
+  "word": "it",
+  "start_s": 23.037,
+  "end_s": 23.218
+ },
+ {
+  "word": "saved",
+  "start_s": 23.24,
+  "end_s": 23.513
+ },
+ {
+  "word": "one",
+  "start_s": 23.518,
+  "end_s": 23.727
+ },
+ {
+  "word": "owner",
+  "start_s": 23.744,
+  "end_s": 24.024
+ },
+ {
+  "word": "twenty",
+  "start_s": 24.046,
+  "end_s": 24.35
+ },
+ {
+  "word": "hours.",
+  "start_s": 24.358,
+  "end_s": 24.632
+ },
+ {
+  "word": "That",
+  "start_s": 24.842,
+  "end_s": 25.104
+ },
+ {
+  "word": "is",
+  "start_s": 25.126,
+  "end_s": 25.309
+ },
+ {
+  "word": "time",
+  "start_s": 25.315,
+  "end_s": 25.557
+ },
+ {
+  "word": "you",
+  "start_s": 25.567,
+  "end_s": 25.804
+ },
+ {
+  "word": "can",
+  "start_s": 25.846,
+  "end_s": 26.047
+ },
+ {
+  "word": "spend",
+  "start_s": 26.061,
+  "end_s": 26.34
+ },
+ {
+  "word": "growing",
+  "start_s": 26.372,
+  "end_s": 26.694
+ },
+ {
+  "word": "your",
+  "start_s": 26.711,
+  "end_s": 26.93
+ },
+ {
+  "word": "business",
+  "start_s": 26.945,
+  "end_s": 27.287
+ },
+ {
+  "word": "instead.",
+  "start_s": 27.301,
+  "end_s": 27.618
+ },
+ {
+  "word": "If",
+  "start_s": 27.815,
+  "end_s": 28.009
+ },
+ {
+  "word": "you",
+  "start_s": 28.029,
+  "end_s": 28.273
+ },
+ {
+  "word": "run",
+  "start_s": 28.28,
+  "end_s": 28.472
+ },
+ {
+  "word": "a",
+  "start_s": 28.518,
+  "end_s": 28.717
+ },
+ {
+  "word": "hostel",
+  "start_s": 28.766,
+  "end_s": 29.046
+ },
+ {
+  "word": "or",
+  "start_s": 29.093,
+  "end_s": 29.315
+ },
+ {
+  "word": "a",
+  "start_s": 29.326,
+  "end_s": 29.517
+ },
+ {
+  "word": "PG,",
+  "start_s": 29.558,
+  "end_s": 29.787
+ },
+ {
+  "word": "comment",
+  "start_s": 29.813,
+  "end_s": 30.106
+ },
+ {
+  "word": "AGENT",
+  "start_s": 30.122,
+  "end_s": 30.369
+ },
+ {
+  "word": "and",
+  "start_s": 30.372,
+  "end_s": 30.597
+ },
+ {
+  "word": "I",
+  "start_s": 30.611,
+  "end_s": 30.805
+ },
+ {
+  "word": "will",
+  "start_s": 30.808,
+  "end_s": 31.072
+ },
+ {
+  "word": "send",
+  "start_s": 31.106,
+  "end_s": 31.37
+ },
+ {
+  "word": "you",
+  "start_s": 31.415,
+  "end_s": 31.657
+ },
+ {
+  "word": "the",
+  "start_s": 31.685,
+  "end_s": 31.878
+ },
+ {
+  "word": "setup.",
+  "start_s": 31.915,
+  "end_s": 32.179
+ },
+ {
+  "word": "Follow",
+  "start_s": 32.371,
+  "end_s": 32.663
+ },
+ {
+  "word": "for",
+  "start_s": 32.689,
+  "end_s": 32.904
+ },
+ {
+  "word": "more",
+  "start_s": 32.951,
+  "end_s": 33.198
+ },
+ {
+  "word": "automation",
+  "start_s": 33.215,
+  "end_s": 33.569
+ },
+ {
+  "word": "breakdowns.",
+  "start_s": 33.611,
+  "end_s": 34.0
+ }
+]

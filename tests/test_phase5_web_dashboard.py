@@ -99,7 +99,10 @@ def test_channel_monitor_stats(client: TestClient):
     data = resp.json()
     assert data["access_mode"] == "READ_ONLY"
     assert "strictly forbidden" in data["hard_prohibition"]
-    assert data["kpis"]["average_retention_pct"] > 70.0
+    # No analytics source connected: metrics must be empty, never placeholder numbers.
+    assert data["data_source"] is None
+    assert data["kpis"]["average_retention_pct"] is None
+    assert data["recent_shorts"] == []
 
 
 def test_index_page_loads(client: TestClient):

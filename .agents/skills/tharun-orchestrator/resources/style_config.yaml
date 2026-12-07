@@ -1,0 +1,117 @@
+# STYLE_CONFIG — single source of truth for the Tharun Speaks template (v2.0.0)
+# Edit values here. Every script and skill reads this file; nothing else restates these numbers.
+# "# NEW" = added in v2.0 (reference-derived or first-principles). "# v1" = unchanged from process.md 1.0.0.
+
+meta:
+  style_name: "tharun_speaks"
+  config_version: "2.0.0"
+  log_path: "c:/Users/hirth/hirthick-professional/video-editor/video-automation-log.md"
+
+canvas:                                   # v1
+  width: 1080
+  height: 1920
+  fps: 30
+
+duration:
+  target_s: 35                            # NEW: reference timeline runs ~35 s
+  allowed_range_s: [20, 60]
+
+beats:                                    # NEW: fractions of duration so 30/35/60 s all scale
+  hook:     [0.00, 0.17]
+  friction: [0.17, 0.40]
+  pivot:    [0.40, 0.60]
+  proof:    [0.60, 0.80]
+  cta:      [0.80, 1.00]
+
+cadence:
+  target_cut_interval_s: 2.0              # v1
+  hook_interval_s: 0.8                    # NEW: micro-cuts at the open
+  hook_zone_pct: 0.06
+  clip_len_s: {min: 0.5, max: 4.0}        # NEW
+  long_hold_max_s: 7.5                    # NEW: only if covered by overlay or punch-in
+  interval_jitter_pct: 30                 # NEW
+  cut_snap: "nearest_word_boundary"       # NEW
+  cut_snap_window_s: 0.4
+  max_gap_without_interrupt_s: 4.0        # NEW (Law 1)
+  punch_in: {enabled: true, scale_from: 0.98, scale_to: 1.02, alternate_per_cut: true}   # v1
+
+captions:                                 # v1 unless marked
+  chunk_words: 3
+  remainder_rule: "final_card_may_have_1_or_2_words"   # NEW
+  font: {family: "Inter", weight: 800, size: 0.065, letter_spacing: -4.2}
+  color: "#FFFFFF"
+  stroke: {color: "#000000", width_px: 4}
+  shadow: "0px 4px 12px rgba(0,0,0,0.9)"
+  align: "center"
+  vertical_align: "flex-end"
+  safe_margin_bottom_px: 120
+  case: "sentence_or_smart_title"
+  active_token_color: "#BF40BF"           # alt: "#25D366" / "#00E676"
+  reveal: {mode: "progressive", unit: "word"}
+  animation:
+    enter: {duration_ms: 120, easing: "ease-out", from: {opacity: 0, scale: 0.9, translate_y: "0.15em"}}
+    exit:  {duration_ms: 80,  easing: "ease-in",  to:   {opacity: 0, scale: 0.95}}
+  sync_offset_ms: 0                       # NEW
+  min_coverage_of_speech_pct: 95          # NEW
+
+overlays:
+  proof:                                  # NEW: real screenshots / chat / screen recordings
+    count_per_35s: [3, 5]
+    len_s: [1.0, 2.5]
+    allowed_sources: ["own_screenshot", "own_screen_recording", "own_chat_capture"]
+  montage:                                # NEW: ~4 s still burst before CTA
+    enabled: true
+    start_pct: 0.77
+    len_s: 4.0
+    stills: 5
+  stock: {max_clips: 2, sources: ["pexels", "pixabay"]}   # v1
+  forbidden: ["raw_svg", "ai_diffusion_imagery", "moving_raw_recording_as_graphic"]  # v1
+  motion_graphics:                        # v1 placement, now fractions
+    cta_pill_template: "library:motion-graphic:08aeec62-dffe-4973-b1da-b9bddd492d63"
+    hook_title:     {window_pct: [0.00, 0.09]}
+    section_header: {window_pct: [0.34, 0.40]}
+    cta_pill:       {window_pct: [0.63, 0.74]}
+
+sfx:                                      # event-bound (Law 3)
+  pair_tolerance_frames: 2
+  lead_frames: 0                          # negative = sound leads picture
+  density_per_10s: [2, 4]                 # NEW
+  min_spacing_s: 0.4
+  required_events: ["hook_open", "pre_cta_riser", "final_transition"]   # never dropped by density rules
+  drop_priority: ["screenshot_flash", "overlay_in", "message_event", "success_event", "problem_statement"]  # dropped first -> last
+  events:                                 # IDs carried from v1; re-verify in the ChatCut library before first run
+    hook_open:         "library:sound:taiko-hit"
+    overlay_in:        "library:sound:simple-whoosh"
+    problem_statement: "library:sound:record-scratch-stop"
+    message_event:     "library:sound:phone-notification-ping"
+    success_event:     "library:sound:sent-message-ping"
+    pre_cta_riser:     "library:sound:sharp-bass-riser"    # starts cta_start - riser_lead_s
+    final_transition:  "library:sound:simple-whoosh"
+    screenshot_flash:  "library:sound:<flash-id-TBD>"      # NEW: confirm ID in library
+  riser_lead_s: 2.0
+
+audio:
+  voice_db: 0                             # v1
+  music_duck_db: -18                      # v1 (= 0.125 gain)
+  music_pause_db: -9                      # v1
+  duck_attack_ms: 80                      # NEW
+  duck_release_ms: 300                    # NEW
+  music_source_rule: "licensed_or_library_only"   # NEW
+
+intensity:                                # NEW (Law 2): 1 light .. 5 hard
+  hook: 5
+  friction: 3
+  pivot: 4
+  proof: 3
+  cta: 5
+  max_level5_per_10s: 2
+  reserve_for_cta: true
+
+quality:
+  style_pass_score: 8.5                   # v1
+  max_autofix_iterations: 2               # NEW
+  snapped_cut_min_pct: 90                 # NEW
+
+tuning:
+  lock_marker: "LOCK"                     # NEW
+  promote_after_n_videos: 2               # NEW

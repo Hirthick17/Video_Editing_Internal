@@ -35,3 +35,6 @@ Thumbs.db
 ~$*.xlsx
 reports/reports/
 
+
+# Local copy of .agents/ (the folder itself is tracked)
+agents-folder.zip
