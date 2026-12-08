@@ -1,0 +1,1848 @@
+{
+ "name": "LupFut PG Voice Promo 01 (9:16)",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "designStyleId": "da73bbb9-72f2-43a8-9b9b-f9d3b3f40791",
+ "ids": "runs/pgvoice-promo-01/ids_9x16.json",
+ "assets": {
+  "vo2": {
+   "file": "D:/HirthicksVision/voice/pgvoice-promo-02/vo_Laomedeia.wav",
+   "folder": "Assets/Voice"
+  },
+  "logo_w": {
+   "file": "D:/HirthicksVision/brand/lupfut/loop-mark/loop_mark_white_shadow_176.png",
+   "folder": "Assets/Brand"
+  },
+  "logo_p": {
+   "file": "D:/HirthicksVision/brand/lupfut/loop-mark/loop_mark_purple_128.png",
+   "folder": "Assets/Brand"
+  },
+  "st_room3": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/stills/room3.jpg",
+   "folder": "Assets/Stills"
+  },
+  "music": {
+   "file": "D:/HirthicksVision/music/outside_the_box_cc0_freesound-790954.mp3",
+   "folder": "Assets/Music"
+  },
+  "rec": {
+   "file": "D:/HirthicksVision/captures/pgvoice/pgvoice_1170x2532.mp4",
+   "folder": "Assets/Screen"
+  },
+  "wordmark": {
+   "file": "D:/HirthicksVision/brand/lupfut/wordmark_white_alpha.png",
+   "folder": "Assets/Brand"
+  },
+  "qr": {
+   "file": "D:/HirthicksVision/brand/lupfut/qr/pgvoice_video.png",
+   "folder": "Assets/Brand"
+  },
+  "st_bright": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/stills/bright4.jpg",
+   "folder": "Assets/Stills"
+  },
+  "st_room": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/stills/room4.jpg",
+   "folder": "Assets/Stills"
+  },
+  "st_bill": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/stills/bill1.jpg",
+   "folder": "Assets/Stills"
+  },
+  "st_persona": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/stills/persona_card.png",
+   "folder": "Assets/Stills"
+  },
+  "call3": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/call3.mp4",
+   "folder": "Assets/Stock"
+  },
+  "room3": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/room3.mp4",
+   "folder": "Assets/Stock"
+  },
+  "bill0": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/bill0.mp4",
+   "folder": "Assets/Stock"
+  },
+  "call1": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/call1.mp4",
+   "folder": "Assets/Stock"
+  },
+  "wroom3": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/wroom3.mp4",
+   "folder": "Assets/Stock"
+  },
+  "friends3": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/friends3.mp4",
+   "folder": "Assets/Stock"
+  },
+  "calmroom0": {
+   "file": "D:/HirthicksVision/stock/pgvoice-promo-01/calmroom0.mp4",
+   "folder": "Assets/Stock"
+  }
+ },
+ "mg": {
+  "PromoCard": {
+   "file": "mg-library/promo/PromoCard.jsx",
+   "props": [
+    [
+     "headline",
+     "Headline (**bold**)",
+     "text",
+     "Your PG, **your voice.**"
+    ],
+    [
+     "photoId",
+     "Photo",
+     "image",
+     ""
+    ],
+    [
+     "photoFit",
+     "Photo fit cover|contain",
+     "text",
+     "cover"
+    ],
+    [
+     "chips",
+     "Chips A|B|C",
+     "text",
+     ""
+    ],
+    [
+     "bubbles",
+     "Bubbles them:..|me:..",
+     "text",
+     ""
+    ],
+    [
+     "background",
+     "Background brand|soft|white|none",
+     "text",
+     "brand"
+    ],
+    [
+     "headlineSize",
+     "Headline size",
+     "number",
+     96
+    ],
+    [
+     "chipsAt",
+     "Chips at (s)",
+     "number",
+     0.9
+    ],
+    [
+     "bubblesAt",
+     "Bubbles at (s)",
+     "number",
+     0.6
+    ],
+    [
+     "stepGap",
+     "Step gap (s)",
+     "number",
+     0.45
+    ],
+    [
+     "brandColor",
+     "Brand colour",
+     "color",
+     "#7700F4"
+    ]
+   ]
+  },
+  "PhoneFrame": {
+   "file": "mg-library/promo/PhoneFrame.jsx",
+   "props": [
+    [
+     "layer",
+     "Layer back|front",
+     "text",
+     "back"
+    ],
+    [
+     "headline",
+     "Headline (· separated)",
+     "text",
+     "12 questions · 4 minutes · Private"
+    ],
+    [
+     "screenX",
+     "Screen x",
+     "number",
+     260
+    ],
+    [
+     "screenY",
+     "Screen y",
+     "number",
+     330
+    ],
+    [
+     "screenW",
+     "Screen w",
+     "number",
+     560
+    ],
+    [
+     "screenH",
+     "Screen h",
+     "number",
+     1212
+    ],
+    [
+     "brandColor",
+     "Brand colour",
+     "color",
+     "#7700F4"
+    ]
+   ]
+  },
+  "ListingGlitch": {
+   "file": "mg-library/promo/ListingGlitch.jsx",
+   "props": [
+    [
+     "brightId",
+     "Listing photo",
+     "image",
+     ""
+    ],
+    [
+     "realId",
+     "Real room photo",
+     "image",
+     ""
+    ],
+    [
+     "title",
+     "Listing title",
+     "text",
+     "Spacious AC room"
+    ],
+    [
+     "subtitle",
+     "Listing subtitle",
+     "text",
+     "Near college · Food included"
+    ],
+    [
+     "caption",
+     "Caption",
+     "text",
+     ""
+    ],
+    [
+     "glitchAt",
+     "Glitch at (s)",
+     "number",
+     1.7
+    ]
+   ]
+  },
+  "LoopMark": {
+   "file": "mg-library/promo/LoopMark.jsx",
+   "props": [
+    [
+     "mode",
+     "Mode wipe|end",
+     "text",
+     "end"
+    ],
+    [
+     "headline",
+     "Headline (wipe)",
+     "text",
+     "What if PG owners **actually listened?**"
+    ],
+    [
+     "wordmarkId",
+     "Wordmark (white)",
+     "image",
+     ""
+    ],
+    [
+     "qrId",
+     "QR code",
+     "image",
+     ""
+    ],
+    [
+     "cta",
+     "CTA",
+     "text",
+     "Take the survey"
+    ],
+    [
+     "url",
+     "URL",
+     "text",
+     "lupfut.in/pgvoice"
+    ],
+    [
+     "small",
+     "Small line",
+     "text",
+     "Private · No name, no phone number · Get your PG profile"
+    ],
+    [
+     "brandColor",
+     "Brand colour",
+     "color",
+     "#7700F4"
+    ]
+   ]
+  }
+ },
+ "master": [
+  {
+   "assetId": "builtin:audio-effect-limiter",
+   "props": {
+    "ceilingDb": -1.5,
+    "attackMs": 5,
+    "releaseMs": 80
+   }
+  }
+ ],
+ "items": [
+  {
+   "track": "V1",
+   "kind": "video",
+   "asset": "call3",
+   "start": 0.0,
+   "dur": 1.6,
+   "in": 1.0,
+   "fit": "cover"
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "ListingGlitch",
+   "start": 1.6,
+   "dur": 2.1,
+   "props": {
+    "brightId": "@st_bright",
+    "realId": "@st_room3",
+    "glitchAt": 1.15,
+    "caption": ""
+   }
+  },
+  {
+   "track": "V1",
+   "kind": "video",
+   "asset": "room3",
+   "start": 3.7,
+   "dur": 0.6,
+   "in": 4.0,
+   "fit": "cover"
+  },
+  {
+   "track": "V1",
+   "kind": "video",
+   "asset": "bill0",
+   "start": 4.3,
+   "dur": 2.0,
+   "in": 2.0,
+   "fit": "cover"
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "PromoCard",
+   "start": 6.3,
+   "dur": 2.1,
+   "props": {
+    "headline": "My deposit? **Still waiting.**",
+    "photoId": "@st_bill",
+    "background": "brand",
+    "headlineSize": 88
+   }
+  },
+  {
+   "track": "V1",
+   "kind": "video",
+   "asset": "call1",
+   "start": 8.4,
+   "dur": 1.7,
+   "in": 3.0,
+   "fit": "cover"
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "PromoCard",
+   "start": 10.1,
+   "dur": 1.5,
+   "props": {
+    "headline": "**No reply.**",
+    "bubbles": "me:Sir, my deposit?|me:Hello sir?|me:Please reply",
+    "bubblesAt": 0.15,
+    "stepGap": 0.28,
+    "background": "brand"
+   }
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "PromoCard",
+   "start": 11.6,
+   "dur": 2.3,
+   "props": {
+    "headline": "**Amma**",
+    "bubbles": "them:Is it safe ma?|them:Food okay?|me:Yes ma, all good",
+    "bubblesAt": 0.25,
+    "stepGap": 0.4,
+    "background": "soft"
+   }
+  },
+  {
+   "track": "V1",
+   "kind": "video",
+   "asset": "wroom3",
+   "start": 13.9,
+   "dur": 2.4,
+   "in": 5.9,
+   "fit": "cover"
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "LoopMark",
+   "start": 16.3,
+   "dur": 5.1,
+   "props": {
+    "mode": "wipe",
+    "headline": "What if PG owners **actually listened?**"
+   }
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "PhoneFrame",
+   "start": 21.4,
+   "dur": 8.0,
+   "props": {
+    "layer": "back",
+    "headline": "Just tap · Private · Your PG profile",
+    "screenX": 260,
+    "screenY": 330,
+    "screenW": 560,
+    "screenH": 1212
+   }
+  },
+  {
+   "track": "V3",
+   "kind": "video",
+   "asset": "rec",
+   "start": 21.4,
+   "dur": 3.2,
+   "in": 3.2,
+   "fit": "cover",
+   "rect": [
+    260,
+    330,
+    560,
+    1212
+   ],
+   "radius": 58
+  },
+  {
+   "track": "V3",
+   "kind": "video",
+   "asset": "rec",
+   "start": 24.6,
+   "dur": 3.6,
+   "in": 6.6,
+   "fit": "cover",
+   "rect": [
+    260,
+    330,
+    560,
+    1212
+   ],
+   "radius": 58
+  },
+  {
+   "track": "V3",
+   "kind": "video",
+   "asset": "rec",
+   "start": 28.2,
+   "dur": 1.2,
+   "in": 28.0,
+   "fit": "cover",
+   "rect": [
+    260,
+    330,
+    560,
+    1212
+   ],
+   "radius": 58
+  },
+  {
+   "track": "V4",
+   "kind": "mg",
+   "mg": "PhoneFrame",
+   "start": 21.4,
+   "dur": 8.0,
+   "props": {
+    "layer": "front",
+    "screenX": 260,
+    "screenY": 330,
+    "screenW": 560,
+    "screenH": 1212
+   }
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "PromoCard",
+   "start": 29.4,
+   "dur": 3.0,
+   "props": {
+    "headline": "My PG profile",
+    "photoId": "@st_persona",
+    "photoFit": "contain",
+    "background": "soft",
+    "headlineSize": 88
+   }
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "PromoCard",
+   "start": 32.4,
+   "dur": 3.2,
+   "props": {
+    "headline": "Sent to **my gang**",
+    "bubbles": "me:I'm The Smart Planner|them:Obviously!|them:Wait, doing mine",
+    "bubblesAt": 0.2,
+    "stepGap": 0.35,
+    "background": "brand"
+   }
+  },
+  {
+   "track": "V1",
+   "kind": "video",
+   "asset": "friends3",
+   "start": 35.6,
+   "dur": 3.0,
+   "in": 2.5,
+   "fit": "cover"
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "PromoCard",
+   "start": 38.6,
+   "dur": 3.3,
+   "props": {
+    "headline": "What **really** matters",
+    "chips": "Honest prices|Real rooms|Fair rules",
+    "chipsAt": 0.4,
+    "stepGap": 0.55,
+    "background": "brand"
+   }
+  },
+  {
+   "track": "V1",
+   "kind": "video",
+   "asset": "calmroom0",
+   "start": 41.9,
+   "dur": 2.6,
+   "in": 1.0,
+   "fit": "cover",
+   "rate": 0.8
+  },
+  {
+   "track": "V2",
+   "kind": "mg",
+   "mg": "LoopMark",
+   "start": 44.5,
+   "dur": 15.5,
+   "props": {
+    "mode": "end",
+    "wordmarkId": "@wordmark",
+    "qrId": "@qr",
+    "cta": "Take the survey",
+    "url": "lupfut.in/pgvoice",
+    "small": "Private · No name, no phone number · Get your PG profile"
+   }
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 0.15,
+   "dur": 3.16,
+   "in": 0.0,
+   "gain": 1.5
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 4.5,
+   "dur": 5.16,
+   "in": 3.4,
+   "gain": 1.5
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 11.8,
+   "dur": 3.72,
+   "in": 8.88,
+   "gain": 1.5
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 16.9,
+   "dur": 3.7,
+   "in": 12.92,
+   "gain": 1.5
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 21.9,
+   "dur": 4.88,
+   "in": 17.22,
+   "gain": 1.5
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 29.6,
+   "dur": 4.78,
+   "in": 22.42,
+   "gain": 1.5
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 36.0,
+   "dur": 5.28,
+   "in": 27.62,
+   "gain": 1.5
+  },
+  {
+   "track": "A1",
+   "kind": "audio",
+   "asset": "vo2",
+   "start": 47.0,
+   "dur": 2.86,
+   "in": 33.2,
+   "gain": 1.5
+  },
+  {
+   "track": "A2",
+   "kind": "audio",
+   "asset": "music",
+   "start": 3.85,
+   "dur": 54.58,
+   "in": 0,
+   "rate": 1.1,
+   "gain": -17,
+   "fadeIn": 0.8,
+   "fadeOut": 2.0
+  },
+  {
+   "track": "A3",
+   "kind": "sfx",
+   "sound": "micro-whip-pan",
+   "start": 1.6,
+   "gain": -14
+  },
+  {
+   "track": "A4",
+   "kind": "sfx",
+   "sound": "definitive-punch-impact",
+   "start": 2.72,
+   "gain": -12
+  },
+  {
+   "track": "A5",
+   "kind": "sfx",
+   "sound": "airy-short-whoosh",
+   "start": 4.3,
+   "gain": -14
+  },
+  {
+   "track": "A3",
+   "kind": "sfx",
+   "sound": "snappy-ui-pop-in",
+   "start": 6.3,
+   "gain": -12
+  },
+  {
+   "track": "A4",
+   "kind": "sfx",
+   "sound": "airy-short-whoosh",
+   "start": 8.4,
+   "gain": -14
+  },
+  {
+   "track": "A5",
+   "kind": "sfx",
+   "sound": "snappy-ui-pop-in",
+   "start": 10.25,
+   "gain": -13
+  },
+  {
+   "track": "A3",
+   "kind": "sfx",
+   "sound": "breezy-whip-whoosh",
+   "start": 11.6,
+   "gain": -14
+  },
+  {
+   "track": "A4",
+   "kind": "sfx",
+   "sound": "deep-short-whoosh",
+   "start": 16.3,
+   "gain": -10
+  },
+  {
+   "track": "A5",
+   "kind": "sfx",
+   "sound": "airy-short-whoosh",
+   "start": 21.4,
+   "gain": -13
+  },
+  {
+   "track": "A3",
+   "kind": "sfx",
+   "sound": "bright-sparkle-whoosh",
+   "start": 29.4,
+   "gain": -12
+  },
+  {
+   "track": "A4",
+   "kind": "sfx",
+   "sound": "snappy-ui-pop-in",
+   "start": 32.6,
+   "gain": -12
+  },
+  {
+   "track": "A5",
+   "kind": "sfx",
+   "sound": "breezy-whip-whoosh",
+   "start": 35.6,
+   "gain": -14
+  },
+  {
+   "track": "A3",
+   "kind": "sfx",
+   "sound": "snappy-ui-pop-in",
+   "start": 38.9,
+   "gain": -12
+  },
+  {
+   "track": "A4",
+   "kind": "sfx",
+   "sound": "deep-short-whoosh",
+   "start": 44.5,
+   "gain": -11
+  },
+  {
+   "track": "A5",
+   "kind": "sfx",
+   "sound": "snappy-ui-pop-in",
+   "start": 45.9,
+   "gain": -8
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "The photos looked perfect",
+   "start": 0.15,
+   "dur": 2.16,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Then I walked in",
+   "start": 2.31,
+   "dur": 1.13,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Extra charges on",
+   "start": 4.5,
+   "dur": 0.86,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "my first bill",
+   "start": 5.36,
+   "dur": 0.88,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "My deposit?",
+   "start": 6.24,
+   "dur": 0.56,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Still waiting",
+   "start": 6.8,
+   "dur": 1.02,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "And the owner?",
+   "start": 7.82,
+   "dur": 0.6,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Stopped picking up",
+   "start": 8.42,
+   "dur": 1.37,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Amma kept asking",
+   "start": 11.8,
+   "dur": 1.06,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#1A0638",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 0
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "is it safe ma?",
+   "start": 12.86,
+   "dur": 0.98,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#1A0638",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 0
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "And I had",
+   "start": 13.84,
+   "dur": 0.56,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#1A0638",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 0
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "to decide",
+   "start": 14.4,
+   "dur": 0.68,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Alone",
+   "start": 15.08,
+   "dur": 0.57,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "So when someone finally",
+   "start": 16.9,
+   "dur": 1.1,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "asked us students",
+   "start": 18.0,
+   "dur": 0.76,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "what we want",
+   "start": 18.76,
+   "dur": 1.04,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "I said yes",
+   "start": 19.8,
+   "dur": 0.93,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "LupFut's student survey",
+   "start": 21.9,
+   "dur": 1.42,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "No typing",
+   "start": 23.32,
+   "dur": 0.78,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Just tap",
+   "start": 24.1,
+   "dur": 0.64,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "tap",
+   "start": 24.74,
+   "dur": 0.38,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "slide",
+   "start": 25.12,
+   "dur": 0.5,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "done",
+   "start": 25.62,
+   "dur": 0.62,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Super quick",
+   "start": 26.24,
+   "dur": 0.67,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "At the end",
+   "start": 29.6,
+   "dur": 0.54,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#1A0638",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 0
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "I got my",
+   "start": 30.14,
+   "dur": 0.54,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#1A0638",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 0
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "PG profile",
+   "start": 30.68,
+   "dur": 1.2,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#1A0638",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 0
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Smart Planner",
+   "start": 31.88,
+   "dur": 0.78,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#1A0638",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 0
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Obviously",
+   "start": 32.66,
+   "dur": 0.88,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Sent it to",
+   "start": 33.54,
+   "dur": 0.34,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "my gang",
+   "start": 33.88,
+   "dur": 0.63,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Our answers tell owners",
+   "start": 36.0,
+   "dur": 1.32,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "what really matters",
+   "start": 37.32,
+   "dur": 1.6,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Honest prices",
+   "start": 38.96,
+   "dur": 0.86,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Real rooms",
+   "start": 39.82,
+   "dur": 0.82,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Fair rules",
+   "start": 40.64,
+   "dur": 0.77,
+   "rect": [
+    80,
+    1590,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Your voice",
+   "start": 47.0,
+   "dur": 0.94,
+   "rect": [
+    80,
+    1720,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Better PGs",
+   "start": 47.94,
+   "dur": 0.96,
+   "rect": [
+    80,
+    1720,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V6",
+   "kind": "text",
+   "text": "Take the survey now",
+   "start": 48.9,
+   "dur": 1.09,
+   "rect": [
+    80,
+    1720,
+    920,
+    110
+   ],
+   "style": {
+    "fontFamily": "Inter",
+    "fontSize": 70,
+    "fontStyle": {
+     "variant": "normal",
+     "weight": 800
+    },
+    "color": "#FFFFFF",
+    "align": "center",
+    "letterSpacing": -1,
+    "strokeColor": "#1A0638",
+    "strokeWidth": 6
+   }
+  },
+  {
+   "track": "V9",
+   "kind": "image",
+   "asset": "logo_w",
+   "start": 0.0,
+   "dur": 11.6,
+   "rect": [
+    515,
+    57,
+    50,
+    50
+   ],
+   "fit": "contain"
+  },
+  {
+   "track": "V9",
+   "kind": "image",
+   "asset": "logo_p",
+   "start": 11.6,
+   "dur": 2.3,
+   "rect": [
+    522,
+    64,
+    36,
+    36
+   ],
+   "fit": "contain"
+  },
+  {
+   "track": "V9",
+   "kind": "image",
+   "asset": "logo_w",
+   "start": 13.9,
+   "dur": 15.5,
+   "rect": [
+    515,
+    57,
+    50,
+    50
+   ],
+   "fit": "contain"
+  },
+  {
+   "track": "V9",
+   "kind": "image",
+   "asset": "logo_p",
+   "start": 29.4,
+   "dur": 3.0,
+   "rect": [
+    522,
+    64,
+    36,
+    36
+   ],
+   "fit": "contain"
+  },
+  {
+   "track": "V9",
+   "kind": "image",
+   "asset": "logo_w",
+   "start": 32.4,
+   "dur": 12.1,
+   "rect": [
+    515,
+    57,
+    50,
+    50
+   ],
+   "fit": "contain"
+  }
+ ]
+}

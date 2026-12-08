@@ -1,3 +1,4 @@
 video_id,product,type,title,status,shoot_by,edit_by,publish_on,notes
 test-01,channel,short,I Wasted 90 Days on YouTube (re-edit),review,,2026-12-01,,Test edit in ChatCut project c0a829ec; captions need Hirthick's check
 lupfut-demo-01,LupFut,website-demo,LupFut product demo (website),review,,2026-12-02,,"v3 exported (outro fixed) and placed on the landing page (live). 16:9, English AI VO, SaaS-demo pipeline; refs f5qWATZEne0 (#1) SgmuplXU2iY (#2) wwIt5ZvROrs"
+pgvoice-promo-01,LupFut,promo,"Your PG, your voice: student survey promo (9:16 + 16:9)",review,,2026-12-08,,"v2 exported: female student POV, no time claims, CTA lupfut.in/pgvoice + QR ?r=video / ?r=video16x9. Projects 9d756866 (9:16), f76c9e22 (16:9)"

@@ -37,12 +37,13 @@ marketing teams and build-in-public founders:
 |---|---|
 | `playbooks/shorts.md` | Shorts pipeline: settled rules, defaults, mistakes → checks |
 | `playbooks/saas-demo.md` | SaaS / website demo pipeline |
+| `playbooks/promo.md` | Promo / survey / campaign ads (9:16 + 16:9): `pipeline/promo_build.py` + `mg-library/promo/` + a per-video `runs/<id>/storyboard.py` |
 | `content/CONTENT_MANAGER.md` | How to plan series, write scripts and shot lists, schedule, remind, package |
 | `content/calendar.csv` | Every video: id, product, type, title, shoot_by, edit_by, publish_on, status |
 | `content/projects/<product>/` | brief.md, series-plan.md, scripts/, shotlists/, publish/ |
 | `runs/<video-id>/` | RUN_LOG.md + the exact scripts and JSON used to build that edit (reproducible) |
 | `references/` | Measured studies of reference creators and demos |
-| `pipeline/` | Shared tools: `cc.sh` (ChatCut CLI), `analyze_refs.py`, `transcribe_local.py`, `energy_cut.py`, `assemble_cut.py`, `align_final_to_raw.py`, `ripple_retime.py` |
+| `pipeline/` | Shared tools: `cc.sh` (ChatCut CLI), `analyze_refs.py`, `transcribe_local.py`, `energy_cut.py`, `assemble_cut.py`, `align_final_to_raw.py`, `ripple_retime.py`; promo: `promo_build.py`, `gemini_tts.py`, `vo_words.py`, `make_qr.py`, `make_loop_mark.py` |
 | `app/`, `tests/`, `docs/build-pack/` | Legacy LangGraph backend from Nov 2026. Not used by the current pipelines; do not extend without asking |
 
 ## 4. How to talk to ChatCut
