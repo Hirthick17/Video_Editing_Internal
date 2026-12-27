@@ -1,6 +1,6 @@
 """Write the LupFut "Loop Block" mark (four bars locked into a square loop, pinwheel corners) as SVG + PNG.
 
-    <venv python> pipeline/make_loop_mark.py [out_dir]      (default D:/HirthicksVision/brand/lupfut/loop-mark)
+    <venv python> pipeline/make_loop_mark.py [out_dir]      (default brand/lupfut/loop-mark)
 
 Same geometry as Mark() in mg-library/promo/LoopMark.jsx: size L, bar thickness 0.2 L, corner radius 0.18 x thickness.
 Outputs: loop_mark_white.svg / loop_mark_purple.svg, and transparent PNGs at 512, 256, 128 and 64 px.
@@ -34,7 +34,7 @@ def png(color: str, size: int) -> Image.Image:
 
 
 def main() -> int:
-    out = Path(sys.argv[1] if len(sys.argv) > 1 else "D:/HirthicksVision/brand/lupfut/loop-mark")
+    out = Path(sys.argv[1] if len(sys.argv) > 1 else str(Path(__file__).resolve().parents[1] / "brand" / "lupfut" / "loop-mark"))
     out.mkdir(parents=True, exist_ok=True)
     for name, c in COLORS.items():
         (out / f"loop_mark_{name}.svg").write_text(svg(c), encoding="utf-8")

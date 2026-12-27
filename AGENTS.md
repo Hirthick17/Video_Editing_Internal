@@ -19,7 +19,8 @@ marketing teams and build-in-public founders:
 2. `playbooks/<pipeline>.md` for the job (Shorts or SaaS demo). These are settled decisions: apply them, don't re-debate them.
 3. `content/CONTENT_MANAGER.md` for planning, scripts and scheduling.
 4. The latest `runs/*/RUN_LOG.md` of the same pipeline, especially its "mistakes" rows.
-5. Career-level context lives outside this repo in `../../decision-log.md` (the hirthick-professional folder). Append to it only for decisions that change goals, products or money.
+5. On Hirthick's machine only: career-level context lives outside this repo in `../../decision-log.md`. Append to it only for decisions that change goals, products or money. Teammates: skip this step; it is not in the repo.
+6. Machine paths (ffmpeg, media root, keys) come from `.env` via `pipeline/config.py`. Never hard-code a new path; first-time setup is `setup.cmd`.
 
 ## 2. Hard rules (Hirthick's decisions; do not change without him)
 - **Editor = ChatCut Desktop.** The edit must be visible and adjustable on the ChatCut timeline. "CapCut", "ChatGPT" and "chat cat" in Hirthick's messages are dictation errors for ChatCut.
@@ -29,7 +30,7 @@ marketing teams and build-in-public founders:
 - **Captions for Shorts:** Tanglish, meaning Hirthick's exact spoken words in English letters, with English words kept in English. Never translate.
 - **Music:** CC0 only (CC-BY-NC is unsafe for a monetised channel).
 - **Never** use other creators' clips, AI-redrawn logos, or real customer data (tenants' Aadhaar, phones, addresses) on screen. Demo apps run only with test data.
-- **Storage:** scripts on C:, everything heavy on `D:\HirthicksVision\` (venv, models, footage, references, stock, music).
+- **Storage:** scripts in the repo, everything heavy under `MEDIA_ROOT` from `.env` (default `D:\HirthicksVision\`: models, footage, references, stock, music).
 - **Secrets:** read keys from environment or `.env` files that are git-ignored. Never write a key, password or OTP into logs, playbooks or commits.
 
 ## 3. Repository map

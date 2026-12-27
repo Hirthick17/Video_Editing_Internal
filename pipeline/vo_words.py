@@ -14,6 +14,8 @@ import sys
 import wave
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 import numpy as np
 
 
@@ -34,7 +36,7 @@ def norm(w: str) -> str:
 def main() -> int:
     wav, txt = Path(sys.argv[1]), Path(sys.argv[2])
     from faster_whisper import WhisperModel
-    m = WhisperModel("small.en", device="cpu", compute_type="int8", download_root=r"D:\HirthicksVision\hf-cache")
+    m = WhisperModel("small.en", device="cpu", compute_type="int8", download_root=str(__import__("config").HF_CACHE))
     segs, _ = m.transcribe(load(wav), language="en", word_timestamps=True, beam_size=5)
     words = [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in segs for w in s.words]
     lines = [l.strip() for l in txt.read_text(encoding="utf-8").splitlines() if l.strip()]

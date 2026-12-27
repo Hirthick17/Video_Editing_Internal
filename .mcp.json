@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chatcut_desktop": {
+      "command": "npx",
+      "args": ["-y", "@chatcut/cli@latest", "mcp"]
+    }
+  }
+}

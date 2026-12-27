@@ -1,8 +1,41 @@
-# Hirthick’s Vision Studio | Video Editing Automation Backend
+# Hirthick's Vision Studio: AI video editing in ChatCut
 
-> **Current pipelines (Dec 2026):** start with [`AGENTS.md`](AGENTS.md) and the setup guide
-> [`docs/PIPELINE_REUSE.md`](docs/PIPELINE_REUSE.md) (Shorts and SaaS-demo pipelines in ChatCut Desktop).
-> The rest of this README describes the legacy LangGraph backend in `app/`.
+An AI agent (Claude Code or Codex) plans, scripts, analyses and edits videos in **ChatCut Desktop**,
+following a written knowledge base of settled editing decisions. A human shoots; the agent does the rest
+up to upload, and every edit stays visible and adjustable on the ChatCut timeline.
+
+## Quick start (Windows, ~15 min)
+
+```powershell
+git clone https://github.com/Hirthick17/Video_Editing_Internal.git
+cd Video_Editing_Internal
+.\setup.cmd          # installs Python, Node, ChatCut Desktop, and connects ChatCut to your agent
+```
+Then open ChatCut Desktop, sign in, and in the repo folder run `claude`. Say:
+> Read AGENTS.md, then make a Short from the footage in D:\HirthicksVision\footage\my-video
+
+The repo's `.mcp.json` gives Claude Code the ChatCut tools; `setup.ps1` also registers them for Codex.
+
+## What is inside (the knowledge base)
+
+| Stage | Where |
+|---|---|
+| Context and rules for the agent | [`AGENTS.md`](AGENTS.md) |
+| Content planning, scripts, shot lists, schedule | [`content/CONTENT_MANAGER.md`](content/CONTENT_MANAGER.md), `content/calendar.csv` |
+| Video analysis (reference creators, cut rhythm, loudness) | [`references/`](references/), `pipeline/analyze_refs.py`, `.agents/skills/tharun-*` |
+| Video preparation (transcribe, energy cut, assemble) | `pipeline/transcribe_local.py`, `energy_cut.py`, `assemble_cut.py`, `align_final_to_raw.py` |
+| Editing in ChatCut (captions, MG, music, SFX, export) | [`playbooks/shorts.md`](playbooks/shorts.md), [`saas-demo.md`](playbooks/saas-demo.md), [`promo.md`](playbooks/promo.md), `mg-library/`, `pipeline/cc.py` |
+| Worked examples, step by step with mistakes | [`runs/`](runs/) |
+| Setup details and config | [`docs/PIPELINE_REUSE.md`](docs/PIPELINE_REUSE.md), `.env.example` |
+
+Rules that travel with the repo: free ChatCut features only unless a price is approved, CC0 music only,
+no other creators' clips, fake data only in product demos, and every layer verified with rendered frames.
+
+---
+
+## Legacy backend (Nov 2026)
+
+The rest of this README describes the earlier LangGraph backend in `app/`. It is not used by the current pipelines.
 
 > **An enterprise-grade, resumable, graph-orchestrated backend for AI-assisted YouTube Shorts production using LangGraph, Pydantic, ChatCut Desktop MCP, SQLite, and an Inter-font kinetic typography animation engine.**
 

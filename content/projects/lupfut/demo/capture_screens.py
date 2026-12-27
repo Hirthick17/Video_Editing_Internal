@@ -1,19 +1,22 @@
 """Capture LupFut dashboard screens from the LOCAL demo server (fake data) for demo videos.
 
-Run with the D: venv and PLAYWRIGHT_BROWSERS_PATH=D:\\HirthicksVision\\playwright.
-Output: D:\\HirthicksVision\\footage\\lupfut-demo-01\\screens\\<name>.png (1920x1080 viewport @2x) + a log of
+Run with the D: venv and PLAYWRIGHT_BROWSERS_PATH=<MEDIA_ROOT>\\playwright.
+Output: <MEDIA_ROOT>\\footage\\lupfut-demo-01\\screens\\<name>.png (1920x1080 viewport @2x) + a log of
 each page's visible text (to verify claims before they go in the video).
 """
 import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "pipeline"))
+from config import FFMPEG, MEDIA_ROOT  # noqa: E402
+
 from playwright.sync_api import sync_playwright
 
 BASE = "http://localhost:4100"
-OUT = Path(r"D:\HirthicksVision\footage\lupfut-demo-01\screens")
+OUT = Path(str(MEDIA_ROOT / r"footage\lupfut-demo-01\screens"))
 OUT.mkdir(parents=True, exist_ok=True)
-cfg = json.loads(Path(r"D:\HirthicksVision\demo-db\demo.env.json").read_text(encoding="utf-8-sig"))
+cfg = json.loads(Path(str(MEDIA_ROOT / r"demo-db\demo.env.json")).read_text(encoding="utf-8-sig"))
 PAGES = [("overview", "/dashboard#/overview"), ("rooms", "/dashboard#/rooms"), ("tenants", "/dashboard#/tenants"),
          ("attendance", "/dashboard#/attendance"), ("invoices", "/dashboard#/invoices"), ("finder", "/dashboard#/finder"),
          ("find", "/find"), ("find_pg", "/find#/pg/lupfut-test-pg")]

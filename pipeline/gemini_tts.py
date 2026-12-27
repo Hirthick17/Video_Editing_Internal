@@ -1,7 +1,7 @@
 """Gemini text-to-speech → WAV (free API key; website demos only, per AGENTS.md).
 
 Usage: <venv python> pipeline/gemini_tts.py "<text or @file.txt>" <out.wav> [--voice Fenrir] [--model gemini-2.5-flash-preview-tts] [--style "..."]
-Key: GEMINI_API_KEY from video-editor/.env (git-ignored) or the environment. The key is never printed.
+Key: GEMINI_API_KEY from the repo .env (git-ignored) or the environment. The key is never printed.
 """
 import argparse
 import base64
@@ -13,16 +13,15 @@ import urllib.request
 import wave
 from pathlib import Path
 
-ENV = Path(__file__).resolve().parents[2] / ".env"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import env  # noqa: E402  (reads the environment, then repo .env, then ../.env)
 
 
 def key() -> str:
-    if os.environ.get("GEMINI_API_KEY"):
-        return os.environ["GEMINI_API_KEY"].strip()
-    for line in ENV.read_text(encoding="utf-8").splitlines():
-        if line.startswith("GEMINI_API_KEY="):
-            return line.split("=", 1)[1].strip()
-    sys.exit("GEMINI_API_KEY not set")
+    k = env("GEMINI_API_KEY").strip()
+    if not k:
+        sys.exit("GEMINI_API_KEY not set (add it to .env)")
+    return k
 
 
 def main() -> int:

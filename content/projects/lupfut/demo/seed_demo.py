@@ -1,7 +1,7 @@
 """Seed the LOCAL demo server (run_demo_server.ps1, port 4100) with obviously fake data for videos and sales demos.
 
 All names are invented; phones are 9000xxxxxx test numbers; no Aadhaar/addresses. Idempotent-ish: re-run
-on a fresh D:\\HirthicksVision\\demo-db only. Owner credentials are written to demo-db\\demo.env.json (D:, not git).
+on a fresh <MEDIA_ROOT>\\demo-db only. Owner credentials are written to demo-db\\demo.env.json (D:, not git).
 Usage: python seed_demo.py [--month 2026-11]
 """
 import json
@@ -12,8 +12,11 @@ from datetime import date, timedelta
 from http.cookiejar import CookieJar
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "pipeline"))
+from config import FFMPEG, MEDIA_ROOT  # noqa: E402
+
 BASE = "http://localhost:4100"
-ENVF = Path(r"D:\HirthicksVision\demo-db\demo.env.json")
+ENVF = Path(str(MEDIA_ROOT / r"demo-db\demo.env.json"))
 cfg = json.loads(ENVF.read_text(encoding="utf-8-sig"))
 jar = CookieJar()
 opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))

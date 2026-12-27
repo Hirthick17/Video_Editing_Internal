@@ -38,3 +38,9 @@ reports/reports/
 
 # Local copy of .agents/ (the folder itself is tracked)
 agents-folder.zip
+
+# Local media and private drafts (never public)
+media/
+content/channel-plan-50.md
+.claude/settings.local.json
+runs/born-again-reel/

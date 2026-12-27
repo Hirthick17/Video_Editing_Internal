@@ -5,7 +5,7 @@
 meta:
   style_name: "tharun_speaks"
   config_version: "2.0.0"
-  log_path: "c:/Users/hirth/hirthick-professional/video-editor/video-automation-log.md"
+  log_path: "docs/video-automation-log.md"
 
 canvas:                                   # v1
   width: 1080

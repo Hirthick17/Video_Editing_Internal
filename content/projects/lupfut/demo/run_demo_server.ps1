@@ -1,8 +1,11 @@
 # Runs a LOCAL LupFut server with an isolated demo database (fake data only) for screen captures.
-# Never points at real PG data: DB, files and keys live in D:\HirthicksVision\demo-db\.
+# Never points at real PG data: DB, files and keys live in $MEDIA_ROOT\demo-db\.
 # Usage: powershell -File run_demo_server.ps1   -> http://localhost:4100/dashboard
 $ErrorActionPreference = 'Stop'
-$demo = 'D:\HirthicksVision\demo-db'
+$root = if ($env:MEDIA_ROOT) { $env:MEDIA_ROOT } else { 'D:\HirthicksVision' }
+$demo = Join-Path $root 'demo-db'
+# LUPFUT_SERVER = your checkout of the LupFut (PG_Automation) server folder
+$server = if ($env:LUPFUT_SERVER) { $env:LUPFUT_SERVER } else { 'C:\Users\hirth\TellOS\PG_Automation\server' }
 New-Item -ItemType Directory -Force $demo | Out-Null
 $envFile = Join-Path $demo 'demo.env.json'
 if (-not (Test-Path $envFile)) {
@@ -21,4 +24,4 @@ $env:DASHBOARD_ORIGIN = 'http://localhost:4100'
 $env:PUBLIC_URL = 'http://localhost:4100'
 $env:SCHEDULER_ENABLED = 'false'
 Set-Location $demo   # server's .data fallback resolves here, never in the repo
-& npx --prefix 'C:\Users\hirth\TellOS\PG_Automation\server' tsx 'C:\Users\hirth\TellOS\PG_Automation\server\src\index.ts'
+& npx --prefix $server tsx (Join-Path $server 'src\index.ts')

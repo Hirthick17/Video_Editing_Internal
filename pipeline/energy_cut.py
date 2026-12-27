@@ -16,7 +16,8 @@ import subprocess
 import sys
 import wave
 
-FF = r"C:\Users\hirth\AppData\Local\Programs\ChatCut\ffmpeg.exe"
+sys.path.insert(0, __import__("os").path.dirname(__file__))
+from config import FFMPEG as FF  # noqa: E402
 
 
 def speech_ranges(wav: str, noise_db: float, min_pause: float, pad: float, t_in: float, t_out: float):

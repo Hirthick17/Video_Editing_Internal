@@ -53,18 +53,24 @@ run folder, change the IDs and paths, and follow its RUN_LOG.
 | `references/` | Measured studies of reference creators | Comparing your cut rhythm, loudness and caption size |
 | `runs/<video-id>/` | Reproducible record of each edit | Copying the closest one |
 
-## 5. Machine-specific values to change before running
+## 5. Setup and machine-specific values
 
-These are hard-coded for the original machine and will be moved into one config during the planned
-restructuring. Until then, edit them in place.
+Run `setup.cmd` (or `powershell -ExecutionPolicy Bypass -File setup.ps1`) once. It installs Git, Python,
+Node.js, the pipeline packages, ChatCut Desktop, and connects ChatCut to Claude Code / Codex.
 
-| Value | Where | Change to |
+All machine-specific values live in `.env` (created from `.env.example`) and are read by `pipeline/config.py`:
+
+| Value | Default | Used by |
 |---|---|---|
-| `C:\Users\hirth\AppData\Local\Programs\ChatCut\ffmpeg.exe` | `pipeline/align_final_to_raw.py`, `analyze_refs.py`, `assemble_cut.py`, `energy_cut.py`, `transcribe_local.py`, `runs/test-01-90-days-mistakes/captions.py` | Your ffmpeg path |
-| `D:\HirthicksVision\...` (footage, stock, music, voice, brand, demo DB, model cache) | `pipeline/transcribe_local.py`, `runs/*/*.py`, `content/projects/lupfut/demo/*` | Your media root |
-| Temporary folder and Python path | `pipeline/cc.sh` (lines 3 and 6) | Any writable temp folder and your Python. **This file points at an old session folder and will fail as is.** `pipeline/cc.py` has no such problem and is the safer client |
-| LupFut server path | `content/projects/lupfut/demo/run_demo_server.ps1` | Your checkout of the product being demoed |
-| ChatCut project IDs | `runs/*/*.py`, `ids.json` | IDs from your own ChatCut project |
+| `MEDIA_ROOT` | `D:\HirthicksVision` if D: exists, else `./media` | footage, stock, music, voice, demo DB, model cache |
+| `FFMPEG`, `FFPROBE` | ChatCut's bundled copy, then PATH | every cut, analysis and caption script |
+| `HF_CACHE` | `MEDIA_ROOT\hf-cache` | `transcribe_local.py`, `vo_words.py` |
+| `GEMINI_API_KEY` | empty | `gemini_tts.py` (website-demo voice-over only) |
+| `LUPFUT_SERVER` (environment) | original machine | `content/projects/lupfut/demo/run_demo_server.ps1` |
+
+Still tied to the original machine on purpose: `runs/<video-id>/` scripts are the exact record of past
+edits (their ChatCut project IDs and `D:\HirthicksVision` paths). Copy a run folder and change its IDs and
+paths for your own video; don't edit the old ones.
 
 ## 6. Safety rules that travel with the pipeline
 
@@ -75,11 +81,10 @@ restructuring. Until then, edit them in place.
 - Music must be CC0. Never use other creators' clips.
 - Verify every layer with rendered frames and the sound view before calling an edit done.
 
-## 7. Known gaps (input for the restructuring)
+## 7. Known gaps
 
-- Hard-coded paths above; no single config file or `.env.example` yet.
-- `pipeline/cc.sh` depends on a stale temp folder.
-- `requirements.txt` lists the legacy backend's packages, not the pipeline's (`numpy`, `faster-whisper`, `playwright`).
+- `runs/*` scripts keep their original paths and project IDs (see section 5).
+- The LupFut demo-capture scripts need the private LupFut server; other products need their own capture script.
 - Legacy and current code sit side by side at the top level.
 - One legacy test fails: `tests/test_phase5_intake.py::test_extract_media_metadata_real_assets`
-  expects width 960, but `assets/sample-media/broll-spreadsheet.mp4` is 1080 wide (172 other tests pass).
+  expects width 960, but `assets/sample-media/broll-spreadsheet.mp4` is 1080 wide.

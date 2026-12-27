@@ -13,11 +13,14 @@ import sys
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "pipeline"))
+from config import FFMPEG, MEDIA_ROOT  # noqa: E402
+
 from playwright.sync_api import sync_playwright
 
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:4200"
-OUT = Path(sys.argv[2] if len(sys.argv) > 2 else r"D:\HirthicksVision\captures\pgvoice")
-FF = r"C:\Users\hirth\AppData\Local\Programs\ChatCut\ffmpeg.exe"
+OUT = Path(sys.argv[2] if len(sys.argv) > 2 else str(MEDIA_ROOT / r"captures\pgvoice"))
+FF = FFMPEG
 W, H, DSF = 390, 844, 3   # phone viewport; 3x pixels → 1170x2532
 FRAMES = OUT / "frames"
 FRAMES.mkdir(parents=True, exist_ok=True)

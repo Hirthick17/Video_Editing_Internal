@@ -11,7 +11,8 @@ from pathlib import Path
 
 import numpy as np
 
-FF = r"C:\Users\hirth\AppData\Local\Programs\ChatCut\ffmpeg.exe"
+sys.path.insert(0, __import__("os").path.dirname(__file__))
+from config import FFMPEG as FF  # noqa: E402
 SR = 8000
 
 

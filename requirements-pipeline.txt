@@ -1,0 +1,13 @@
+# Current pipelines (pipeline/, runs/, .agents/skills, content/projects/*/demo).
+# The legacy LangGraph backend in app/ uses requirements.txt instead.
+numpy>=2.0
+Pillow>=11.0
+PyYAML>=6.0
+qrcode>=7.4
+opencv-python-headless>=4.10
+av>=12.0
+playwright>=1.48
+
+# Optional, large: local word-timed transcription (pipeline/transcribe_local.py, vo_words.py).
+# setup.ps1 installs it only with -WithWhisper.
+# faster-whisper>=1.0

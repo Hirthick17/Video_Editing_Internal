@@ -7,7 +7,7 @@ text that the agent converts to Tanglish captions; the creator reviews the text 
 Storage rule (D-025): run this script from C:, keep models, audio and outputs on D:.
 
 Usage:
-  D:\\HirthicksVision\\.venv\\Scripts\\python.exe pipeline/transcribe_local.py <audio_dir> <out_dir> [--model large-v3] [--lang ta]
+  <venv python> pipeline/transcribe_local.py <audio_dir> <out_dir> [--model large-v3] [--lang ta]
 Output: one <name>.json per audio file: {"file","duration","language","segments":[{"start","end","text","words":[{"start","end","word","p"}]}]}
 """
 import argparse
@@ -17,7 +17,10 @@ import sys
 import time
 from pathlib import Path
 
-os.environ.setdefault("HF_HOME", r"D:\HirthicksVision\hf-cache")
+sys.path.insert(0, os.path.dirname(__file__))
+from config import FFMPEG, HF_CACHE  # noqa: E402
+
+os.environ.setdefault("HF_HOME", str(HF_CACHE))
 
 
 def add_cuda_dll_dirs() -> None:
@@ -38,7 +41,7 @@ def load_audio(path: Path):
     """Decode to 16 kHz mono float32 with ffmpeg (avoids the PyAV/faster-whisper version clash)."""
     import subprocess
     import numpy as np
-    ff = r"C:\Users\hirth\AppData\Local\Programs\ChatCut\ffmpeg.exe"
+    ff = FFMPEG
     raw = subprocess.run([ff, "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
